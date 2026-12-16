@@ -1,44 +1,40 @@
-## Hi, I'm Zeyad
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header.dark.svg"><img src="./profile/cards/header.light.svg" width="100%" alt="ZEYAD. AI engineering student, developer at PvPTiers. Egypt"></picture>
+</p>
 
-AI engineering student and software developer from Egypt, currently a developer at [PvPTiers](https://pvptiers.com).
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about.dark.svg"><img src="./profile/cards/about.light.svg" width="100%" alt="Developer at PvPTiers (Aug 2026 to present). Developing content for 36s (Oct 2026 to present). Released ArenaEngine, MeshBridge, AsyncData and DiscordSentinel (Aug 2026). Built Hills Network, a Minecraft PvP server (Mar 2026 to Aug 2026). Joined GitHub (Jul 2023)"></picture>
+</p>
 
-I mainly work on Minecraft projects, including plugins and server-side tools, while also exploring AI, automation, and other areas of software development. I enjoy taking an idea, turning it into something that actually works, and improving it as I learn more.
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack.dark.svg"><img src="./profile/cards/stack.light.svg" width="100%" alt="Stack: Java, Kotlin, Python, Node.js, Rust, C++, Paper, Gradle, MySQL, Redis, Discord, Git, Actions, IntelliJ, PyCharm, VS Code"></picture>
+</p>
 
-Right now I'm building **Hills Network**, a Minecraft PvP server with Sword FFA, Classic FFA and events.
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats.dark.svg"><img src="./profile/cards/stats.light.svg" width="49%" alt="Stats: 19 Commits, 0 PRs, 0 Issues, 0 Stars, 5 Repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages.dark.svg"><img src="./profile/cards/languages.light.svg" width="49%" alt="Languages: Kotlin 61%, Python 24%, Java 15%"></picture>
+</p>
 
-<br/>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak.dark.svg"><img src="./profile/cards/streak.light.svg" width="100%" alt="1202 contributions in the last year. Current streak 9 days. Longest streak 9 days, Nov 15 to Nov 23, 2026"></picture>
+</p>
 
-### Stack
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects.dark.svg"><img src="./profile/cards/projects.light.svg" width="100%" alt="Projects"></picture>
+</p>
 
-<img src="https://skillicons.dev/icons?i=java,kotlin,python,nodejs,rust,cpp,mysql,redis,idea,pycharm,vscode&perline=11" alt="Java, Kotlin, Python, Node.js, Rust, C++, MySQL, Redis, IntelliJ IDEA, PyCharm, VS Code" />
+<p align="center">
+<a href="https://github.com/imykSeo/ArenaEngine"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-arenaengine.dark.svg"><img src="./profile/cards/project-arenaengine.light.svg" width="49%" alt="ArenaEngine: Paper plugin for dynamic arenas with templates, world resets, player isolation and concurrent matches"></picture></a>
+<a href="https://github.com/imykSeo/MeshBridge"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-meshbridge.dark.svg"><img src="./profile/cards/project-meshbridge.light.svg" width="49%" alt="MeshBridge: Links multiple Paper servers over Redis pub/sub to share player presence and messaging"></picture></a>
+<a href="https://github.com/imykSeo/AsyncData"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-asyncdata.dark.svg"><img src="./profile/cards/project-asyncdata.light.svg" width="49%" alt="AsyncData: Async MySQL and Redis layer for Paper plugins with pooling, batching, migrations and retries"></picture></a>
+<a href="https://github.com/imykSeo/DiscordSentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-discordsentinel.dark.svg"><img src="./profile/cards/project-discordsentinel.light.svg" width="49%" alt="DiscordSentinel: Discord bot for server health checks, activity analytics and config backups"></picture></a>
+</p>
 
-<br/>
+<p align="center">
+<a href="https://github.com/imykSeo"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-github.dark.svg"><img src="./profile/cards/link-github.light.svg" width="23%" alt="GitHub"></picture></a>
+<a href="https://pvptiers.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-pvptiers.dark.svg"><img src="./profile/cards/link-pvptiers.light.svg" width="23%" alt="PvPTiers"></picture></a>
+</p>
 
-### Projects
-
-| Project | Description | Language |
-| --- | --- | --- |
-| [ArenaEngine](https://github.com/imykSeo/ArenaEngine) | Paper plugin for dynamic arenas with templates, world resets, player isolation and concurrent matches | Kotlin |
-| [MeshBridge](https://github.com/imykSeo/MeshBridge) | Links multiple Paper servers over Redis pub/sub to share player presence and messaging | Kotlin |
-| [AsyncData](https://github.com/imykSeo/AsyncData) | Async MySQL and Redis layer for Paper plugins with pooling, batching, migrations and retries | Java |
-| [DiscordSentinel](https://github.com/imykSeo/DiscordSentinel) | Discord bot for server health checks, activity analytics and config backups | Python |
-| [AnchorPlus](https://github.com/imykSeo/AnchorPlus) | Native personal planner with calendar, tasks, habits and time tracking | Rust |
-
-<br/>
-
-### Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
-  <img src="./assets/contributions.light.svg" width="100%" alt="Contribution streaks and calendar for the last 12 months" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg" />
-  <img src="./assets/overview.light.svg" width="100%" alt="Contributions, stars, followers, pull requests and repositories" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg" />
-  <img src="./assets/languages.light.svg" width="100%" alt="Languages used across public repositories" />
-</picture>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer.dark.svg"><img src="./profile/cards/footer.light.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>
+</p>

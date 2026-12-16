@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="256" viewBox="0 0 630 256" role="img">
+<title>ArenaEngine: Paper plugin for dynamic arenas with templates, world resets, player isolation and concurrent matches</title>
+<style>@font-face{font-family:JetBrains Mono;font-weight:400;src:url(data:font/woff2;base64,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) format("woff2")}@font-face{font-family:JetBrains Mono;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAARUABAAAAAACGAAAAP5AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAbBEICoVAhEILGAABNgIkAywEIAWEJgcgDAcbtgYjEZabK8j+4sA2pjV0w4YwySAbKcld7E/MxyLufl3cMDHDK5i0bPe+kzF4nvevPPf+P5OZ9xZ0GUDVilXiSu1M4tkqdist1DFUKXeabz93wyWZTEX/n9/mtz9DkkmGkJexSOk0XidU+h/AH3gARP7/f+/4r5ZNsC42hTKO3nutqcvmAmlbIgl0fA+QeXyCBFqACSaODbqbHKizB0GAMABAUQQvgg8/ggCGNNKQ2XMXVzKDC/BfAAIYCihAJ15dW922bi1LAEsWu1qrHXhAQ1oLYFE2Wprhy3SAgh9fX5i4cCaAk8wAOX/+PcT8KYSZhZx48wS0QJ8DWXgQBB8KxKFAHrpx2fJ1AqxY17ZaIhHicHEQVKIAEEABxKsdoLUA/QKAAg4Qh4MAcbjUAoghCgdlBiZwCpSANED/RfcTTKfTTjjumMMOJCAdQf4rEpFleQIQDjwFsUCYpBArghle7hJ4EZ8/LN2mmMwIk5AQZltsk6k2lQ22+vTjlIMP06wnnDDw4apCjyX4xFoJjpjQUJJ58sS2P0KNmNLAw+r2JyIm1EFguG0JopiSscJHEEbgHtp1MNU+fNggwfsmdBdqqsS2d4vUrEMdMpeQIkpstXVRrL79gRi8sZtYx0i4Wqwnco1HITXOpFMH2OlyjBSsCnVJsJtN6CTQkXvj2ambzwKFF/vCa52asLe0/2Tk0uzsiKXd1D7/WKPoSlqd9HjSGv78VW3JMaevGsndc6hKFi3gPp1xDROZApEPd4fYhlwVsxykRHoRw3BL/smjOAHTby6JpJjuQcdRHjCbirXD5wIU+amErqyeLZpPg+vGXVlSLL6Qbf7Ky5XyGformUYqbo0MS+2GYLaNVzHkCMLrGG2NlS/IgTqGrWu4VgEmsHK5EiEmlAAn+jZcaGe+jRAu8ik83Da6HSYfVk3AiyRfxGFbhFGQJvfgnifm9nbHCnWcerknglyeTRQFjCD54+Dgg5w8IwYtYAzgxcSgAIsBWuHEIICOdS9kjx9uiZz82zfuvAN4cf/8YYAXz+/+mGxPG5wPCF4UAIE/5dPaCcGj2yEBTlqtJc6pIypKSSkzZeWclOud0gCeI4BlFz6u4j0m6KB4eAgHcf1AB28rENIYAMVHBziMZRu4FNAKHlKYq/CSR46SQBgJ4MVHB0QSxqj5jaLmAP5mHW/YCLwGc5ECLJUJe4HQIxw2Oq5mo8nSN2v5cAF1YLOxz2fzebyN3n3O269c2nmFXa+40IwbP77c0GwN0VfIw5zcyL8f7FCFJh7o9yKerhRyW4t1XaLcdaJFTuqRX4BodeQcTgkS5W6WnWvWORe0yvlimDbuG/Zf4ANAKv2S/60X3WcAAA==) format("woff2")}text{font-family:"JetBrains Mono",monospace}.back{transform:scaleX(0)}.sweep{opacity:0}
+@media (prefers-reduced-motion:no-preference){.a{animation-duration:12s;animation-iteration-count:infinite;animation-fill-mode:backwards;transform-box:fill-box;transform-origin:center}@keyframes pop{0%{opacity:0;transform:scale(.2)}2.33%{opacity:1;transform:scale(1.16)}3.33%,83.33%{opacity:1;transform:none}86.25%{opacity:0;transform:scale(.2)}100%{opacity:0;transform:scale(.2)}}.pop{animation-name:pop}@keyframes fade{0%{opacity:0;transform:translateX(-10px)}3.33%,83.33%{opacity:1;transform:none}86.25%{opacity:0;transform:none}100%{opacity:0;transform:none}}.fade{animation-name:fade}.d2{animation-delay:0.1s}.d6{animation-delay:0.3s}.d8{animation-delay:0.4s}.d10{animation-delay:0.5s}.d11{animation-delay:0.55s}.d12{animation-delay:0.6s}.d14{animation-delay:0.7s}.d16{animation-delay:0.8s}.d18{animation-delay:0.9s}.d20{animation-delay:1s}.d22{animation-delay:1.1s}.d25{animation-delay:1.25s}.d28{animation-delay:1.4s}}</style>
+<rect x="1" y="1" width="628" height="254" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<rect x="530" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="544" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d6" x="544" y="22" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="558" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d8" x="558" y="22" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="572" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d10" x="572" y="22" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="586" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="530" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="544" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d8" x="544" y="36" width="12" height="12" rx="2.64" fill="#F08A80"/>
+<rect x="558" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="572" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d12" x="572" y="36" width="12" height="12" rx="2.64" fill="#F08A80"/>
+<rect x="586" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="530" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d8" x="530" y="50" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect x="544" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d10" x="544" y="50" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect x="558" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="572" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d14" x="572" y="50" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect x="586" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d16" x="586" y="50" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect x="530" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d10" x="530" y="64" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="544" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d12" x="544" y="64" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="558" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d14" x="558" y="64" width="12" height="12" rx="2.64" fill="#F08A80"/>
+<rect x="572" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d16" x="572" y="64" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="586" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d18" x="586" y="64" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="530" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d12" x="530" y="78" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="544" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="558" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d16" x="558" y="78" width="12" height="12" rx="2.64" fill="#F08A80"/>
+<rect x="572" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="586" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d20" x="586" y="78" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<text class="a fade d2" x="32" y="62" font-size="28" font-weight="700" fill="#1E0B0C" text-anchor="start">ArenaEngine</text>
+<text class="a fade d8" x="32" y="120" font-size="20" font-weight="400" fill="#7A5E5A" text-anchor="start">Paper plugin for dynamic arenas with templates,</text>
+<text class="a fade d11" x="32" y="146" font-size="20" font-weight="400" fill="#7A5E5A" text-anchor="start">world resets, player isolation and concurrent</text>
+<text class="a fade d14" x="32" y="172" font-size="20" font-weight="400" fill="#7A5E5A" text-anchor="start">matches</text>
+<rect class="a pop d18" x="32" y="209" width="16" height="16" rx="3.52" fill="#9A0B10"/>
+<text class="a fade d18" x="58" y="224" font-size="19" font-weight="400" fill="#1E0B0C" text-anchor="start">Kotlin</text>
+<g class="a pop d22"><rect x="148.39999999999998" y="202" width="73" height="31" rx="7" fill="#F1E2DD"/>
+<text x="159.4" y="223" font-size="17" font-weight="400" fill="#1E0B0C" text-anchor="start">paper</text>
+</g>
+<g class="a pop d25"><rect x="231.39999999999998" y="202" width="83.19999999999999" height="31" rx="7" fill="#F1E2DD"/>
+<text x="242.4" y="223" font-size="17" font-weight="400" fill="#1E0B0C" text-anchor="start">arenas</text>
+</g>
+<g class="a pop d28"><rect x="324.59999999999997" y="202" width="113.8" height="31" rx="7" fill="#F1E2DD"/>
+<text x="335.6" y="223" font-size="17" font-weight="400" fill="#1E0B0C" text-anchor="start">minecraft</text>
+</g>
+</svg>

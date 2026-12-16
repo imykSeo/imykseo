@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="256" viewBox="0 0 630 256" role="img">
+<title>AsyncData: Async MySQL and Redis layer for Paper plugins with pooling, batching, migrations and retries</title>
+<style>@font-face{font-family:JetBrains Mono;font-weight:400;src:url(data:font/woff2;base64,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) format("woff2")}@font-face{font-family:JetBrains Mono;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAARkABAAAAAACAwAAAQKAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwAZBEICoUUhCYLFAABNgIkAxQEIAWEJgcgDAcbdAajooRO0sj+4sAmMmeBP4QjkWkGMdtY0eLlEI+2YRlKDFClPr6i7X3k7PLzm11+iof/3+/bPue+EdU0WcSw9BOVRUjUydMIiQkd0VLIHvFGs5/06t/semblo5ljsmDuE+7k8oii/+pEzLjvYst4uP4v82/c/wDAVw8upz+W4Nrib/z0uzH1uDm9bQElnrfB8jwKME2wBAPRACVrc+CjoktHTdHwkRxXiPzY3QVaASmERiHQbJQ3tH9Y3QwiFfwHAs3mheIMnlUdxdpBBsyuKmv5Rh15dZaBs3I57kpMPkiawB7+4tMBuLZjY//8m6f8iYVJ6NGnJZDzuYpJfCE0SvTiYBbnwT2aRbj/lBV1CL14ipDRCRBIiPp8Q9ZA/gKJgl5cgV48t4BOClzsKEYZZMfaqI/DPK91H9xy03mnHQ8BBKSU5UDo83SjBXjLamUqyGSm0EM0iiXYh/jqYtQy0kd6cCtu7iKttxZNF+a9CZ8cXliAvJyfx63k8Bzi7pzFuOXQItq5RAjaOYkPjRvw0hLRB9mMcFSrtx5eQuiu/g52TFDdTW4OnqAFX9vYaXA5c3bKj8zPEz4BsrxT8171LZ0860suvibjH9HOD6mti3N8WXXpDcaHXvW9TmlZWIB+Uyw9tIi4GBFEgMC5gxBoWS/puLhgvLzk1UXo6KCXKzdfrewIe/Fl/wHk6s5Efb2W1wYEyGo/QtXqSqU1LWu4VFmSNWJNr+xyd6f+T1Em/0/thu/iFqqjusHSNngwLjw7JqKpdpOoZmNX3zA71Dq2sV+TmdNRFtCTUpgSVbQ/dG02rBpixaV0ckZ/4aGijD46uZTebOZ0bY20xyeeSzqcdD4x3h65ldO12Qw1oZuYQO/i2qqShn5LF7O1OzElLrYsuR10oryesORSv63GH/PRsXMTPjvuFIl7JG0VlTWjzcOh3bYGbvHWkMdBoVF2X29TS6mYknZXV9Vb281A17W31SjOus5e3nZ5zjWnSE4654K7j6tnxoUHM6yT5ycXy/PX9Rn2iFauAAK5WE21Ppnok6//FpXyBd7N3rsE71anf//JNpFd5ZtQL0HwX4pZGzBXboDgHUXWdApSJV2pGkWihEJo8lCjJ+r564pEiytFVE144/MlhVHfpNTojVQs2idV5vVLdYaVivVmBVqCVv1SvUZvpA6tmr+jThh3ONhQ7CqwKFaMQW2GMUbRWJWGsQq5URh2HjUc7BxiFHKwGtJqmJsHw8HOX6JYiRIkiAX/SvlPs9vPUqlQ1sTIlv9+soiD00buKC1/ieIP8NfskOFVFoR67toyGzao9hcYw6I9cKM+lnA0FsvJI1OcOKMYLNqYAbEGOdjE2bpxEUsRuODsfxKBMPwi7H1RDQA=) format("woff2")}text{font-family:"JetBrains Mono",monospace}.back{transform:scaleX(0)}.sweep{opacity:0}
+@media (prefers-reduced-motion:no-preference){.a{animation-duration:12s;animation-iteration-count:infinite;animation-fill-mode:backwards;transform-box:fill-box;transform-origin:center}@keyframes pop{0%{opacity:0;transform:scale(.2)}2.33%{opacity:1;transform:scale(1.16)}3.33%,83.33%{opacity:1;transform:none}86.25%{opacity:0;transform:scale(.2)}100%{opacity:0;transform:scale(.2)}}.pop{animation-name:pop}@keyframes fade{0%{opacity:0;transform:translateX(-10px)}3.33%,83.33%{opacity:1;transform:none}86.25%{opacity:0;transform:none}100%{opacity:0;transform:none}}.fade{animation-name:fade}.d2{animation-delay:0.1s}.d4{animation-delay:0.2s}.d6{animation-delay:0.3s}.d8{animation-delay:0.4s}.d10{animation-delay:0.5s}.d11{animation-delay:0.55s}.d12{animation-delay:0.6s}.d14{animation-delay:0.7s}.d16{animation-delay:0.8s}.d18{animation-delay:0.9s}.d20{animation-delay:1s}.d22{animation-delay:1.1s}.d25{animation-delay:1.25s}.d28{animation-delay:1.4s}}</style>
+<rect x="1" y="1" width="628" height="254" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<rect x="530" y="22" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d4" x="530" y="22" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="544" y="22" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d6" x="544" y="22" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="558" y="22" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d8" x="558" y="22" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect x="572" y="22" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d10" x="572" y="22" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="586" y="22" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d12" x="586" y="22" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="530" y="36" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect x="544" y="36" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d8" x="544" y="36" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="558" y="36" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d10" x="558" y="36" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="572" y="36" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d12" x="572" y="36" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="586" y="36" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect x="530" y="50" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect x="544" y="50" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d10" x="544" y="50" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect x="558" y="50" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d12" x="558" y="50" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="572" y="50" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d14" x="572" y="50" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect x="586" y="50" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect x="530" y="64" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect x="544" y="64" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d12" x="544" y="64" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect x="558" y="64" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect x="572" y="64" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d16" x="572" y="64" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect x="586" y="64" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect x="530" y="78" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d12" x="530" y="78" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect x="544" y="78" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d14" x="544" y="78" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect x="558" y="78" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect x="572" y="78" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d18" x="572" y="78" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect x="586" y="78" width="12" height="12" rx="2.64" fill="#24100F"/>
+<rect class="a pop d20" x="586" y="78" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<text class="a fade d2" x="32" y="62" font-size="28" font-weight="700" fill="#FBF3EC" text-anchor="start">AsyncData</text>
+<text class="a fade d8" x="32" y="120" font-size="20" font-weight="400" fill="#A98F8B" text-anchor="start">Async MySQL and Redis layer for Paper plugins</text>
+<text class="a fade d11" x="32" y="146" font-size="20" font-weight="400" fill="#A98F8B" text-anchor="start">with pooling, batching, migrations and retries</text>
+<rect class="a pop d18" x="32" y="209" width="16" height="16" rx="3.52" fill="#9A1218"/>
+<text class="a fade d18" x="58" y="224" font-size="19" font-weight="400" fill="#FBF3EC" text-anchor="start">Java</text>
+<g class="a pop d22"><rect x="125.6" y="202" width="73" height="31" rx="7" fill="#24100F"/>
+<text x="136.6" y="223" font-size="17" font-weight="400" fill="#FBF3EC" text-anchor="start">paper</text>
+</g>
+<g class="a pop d25"><rect x="208.6" y="202" width="73" height="31" rx="7" fill="#24100F"/>
+<text x="219.6" y="223" font-size="17" font-weight="400" fill="#FBF3EC" text-anchor="start">mysql</text>
+</g>
+<g class="a pop d28"><rect x="291.6" y="202" width="73" height="31" rx="7" fill="#24100F"/>
+<text x="302.6" y="223" font-size="17" font-weight="400" fill="#FBF3EC" text-anchor="start">redis</text>
+</g>
+</svg>

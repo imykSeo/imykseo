@@ -2,24 +2,48 @@ name: Profile cards
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "profile/**"
+      - "!profile/cards/**"
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-cards
+
 jobs:
   cards:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: profile
     steps:
       - uses: actions/checkout@v7
 
-      - uses: seijikohara/profile-cards-action@v1
+      - uses: actions/setup-node@v7
         with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          username: imykSeo
-          cards: contributions,overview,languages
-          output-dir: assets
-          themes: light,dark
-          commit: true
-          commit-message: Update profile cards
+          node-version: 24
+          cache: npm
+          cache-dependency-path: profile/package-lock.json
+
+      - run: npm ci
+
+      - run: npm run fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - run: npm run render
+
+      - name: Commit the cards if they changed
+        run: |
+          git add cards ../README.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile cards"
+          git push

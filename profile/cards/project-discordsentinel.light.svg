@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="256" viewBox="0 0 630 256" role="img">
+<title>DiscordSentinel: Discord bot for server health checks, activity analytics and config backups</title>
+<style>@font-face{font-family:JetBrains Mono;font-weight:400;src:url(data:font/woff2;base64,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) format("woff2")}@font-face{font-family:JetBrains Mono;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAUsABAAAAAACfgAAATQAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhwoBmA/U1RBVEwAZBEICohAhnkLIAABNgIkAzwEIAWEJgcgDAcb+wfILgZTuF0YOUmSNU5ud/Tuy1jzRc+Ih4+58v2fbGY32SsAHJC8qUQFQJIUq85kbctCtUYAKlWWVXV1B3/k5b/slpvCjBYuUiPbOisV0OnLmHvh4z+C5/p54x9V60ILlxL2G5X530T9D9ALO8vy////e6f/1bYwnA8DD8OIoz+K2tZtjGXR2hQmHmg0NmXpmBh1sjDTAKxh7IaVlx5KoA9IhVAIHZXQNSQEahuEQfbTpbXgooSFg0BtWALOyKs+tzt6zeABIJPLPMd5iw75WJ4DcDAdH1cACwVA0uOphyc/sBfAG+zXWxzMb1LMRtoWQF7/HZDDuY8tHIXQlViBgx04DzXaXgS4ca/DiHgKKzgohIwlAIGEqPIr5DmA/AcSBVaA0sKuDo4BS3jhYr8aLB0ji94FabG7RGb2z7oHLjrnrDNOFUQIgZJeDDHa9PpSEOcB4h3oXwoKSAluitIY/r779cSmQI+Qmrd41TKPgClfN7TTPOEtyPZu8s6gKwcpBptXX1/e3o5BJ7nhGxSqXhMjg7cDXMcbyn/coM1kHQwl0dMsyIjgfI9N0C7TPiJRnqijJFraCsabegQt66gn2s36lQ0kBlusgA9ugT6ssIaamQnWs41DFImhbAwB0mVR2Qa00XRC4y78rqwL0G6Jb1B76TEInN2a6pBEoKcsGk7IIG6ZjdpPO55MGK4V8IboOdia0P4Pdbaqcevxe2SQ0CcBWl+yv1ds5ItZ2jtfrDYKihm7ijoglxIH1CVI75WYskUqj7F0BSagPk3GXx+qCajzV9mqZHxGnU3rR4zAPEq14tktKQmz+vrAen/GWiMTtxpwyOjRWkLYnrOcK2zTErR2RM9hxlLMWdhxfAU/gWWZU8Y4zIgeDnrV3bb2Yx1dtpq8itLct+HcaRrbH9aFvc2tKA00ZBXiy3hhVlYDsUw0QFqP1pCCduWyUtCuIel8deWau2oSRcP8FIlhxJ0ervXNixCqKGpM6P8tHLrzMfeGLfLpbTtM6srU9EryxUNbelJETMR1G5QND+tiwvLKS/Kr2g2MbkyFkZkZBUQjpHZpNSFoz1nMicgM6AJWECqXCNZqxFoLLJIslt1HLhL90Drcr4usaPKfpryJNXUkzUSSuqzsIrIRArryy4kEHTkW/Gc4LWNjc/jk1VzXFreGouIyTS2boDJVcfPG4u/EJqSaI8JC6mjXDndVaUmlsVEP2qONDWVex2zHzoyf2bBteBH4cRukDhKeR0c/T4gPAznMGZVFy3DgEMjpwgeCnCnXRg49aPOU/HfhFn/h+/p1UjffX/2fZCEyGe53oZIg+IOseW5EMO89BBBefHGeg+YQlSChKs0tRaGmsjZqRbnflAp8g8Bir9D1FhXZ7QqJxmMUouzhK/6UOGzwFaeur7gwYx6XhrXjjnVoRWWHGKWgbxWudH3Fi/XVv9ESPJxgYdLBrEivDkY6XRqwdDS0ehVj9cph10HHrEcZCzOLdDksjLrVY9n10LEwi4LJgMmWjWiJUnlR5aCjFyuWQ8xQL9ZPvjSXhdUQ+1bohRmyQohS20JsAwuESnY1qcfqQgWlvjSpZWEHMiSRhF7WGohk+k4N3ej7+nTK0MXCJJNBv5lbDCbj8rRbAANC4UexMDeHZwAAAA==) format("woff2")}text{font-family:"JetBrains Mono",monospace}.back{transform:scaleX(0)}.sweep{opacity:0}
+@media (prefers-reduced-motion:no-preference){.a{animation-duration:12s;animation-iteration-count:infinite;animation-fill-mode:backwards;transform-box:fill-box;transform-origin:center}@keyframes pop{0%{opacity:0;transform:scale(.2)}2.33%{opacity:1;transform:scale(1.16)}3.33%,83.33%{opacity:1;transform:none}86.25%{opacity:0;transform:scale(.2)}100%{opacity:0;transform:scale(.2)}}.pop{animation-name:pop}@keyframes fade{0%{opacity:0;transform:translateX(-10px)}3.33%,83.33%{opacity:1;transform:none}86.25%{opacity:0;transform:none}100%{opacity:0;transform:none}}.fade{animation-name:fade}.d2{animation-delay:0.1s}.d6{animation-delay:0.3s}.d8{animation-delay:0.4s}.d10{animation-delay:0.5s}.d11{animation-delay:0.55s}.d12{animation-delay:0.6s}.d14{animation-delay:0.7s}.d16{animation-delay:0.8s}.d18{animation-delay:0.9s}.d20{animation-delay:1s}.d22{animation-delay:1.1s}.d25{animation-delay:1.25s}}</style>
+<rect x="1" y="1" width="628" height="254" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<rect x="530" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="544" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d6" x="544" y="22" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect x="558" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="572" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d10" x="572" y="22" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect x="586" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="530" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d6" x="530" y="36" width="12" height="12" rx="2.64" fill="#F08A80"/>
+<rect x="544" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="558" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d10" x="558" y="36" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect x="572" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="586" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d14" x="586" y="36" width="12" height="12" rx="2.64" fill="#F08A80"/>
+<rect x="530" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d8" x="530" y="50" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect x="544" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d10" x="544" y="50" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="558" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d12" x="558" y="50" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="572" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d14" x="572" y="50" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="586" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d16" x="586" y="50" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect x="530" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d10" x="530" y="64" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect x="544" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="558" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d14" x="558" y="64" width="12" height="12" rx="2.64" fill="#F08A80"/>
+<rect x="572" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="586" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d18" x="586" y="64" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect x="530" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d12" x="530" y="78" width="12" height="12" rx="2.64" fill="#F08A80"/>
+<rect x="544" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d14" x="544" y="78" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="558" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect x="572" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d18" x="572" y="78" width="12" height="12" rx="2.64" fill="#E1141A"/>
+<rect x="586" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
+<rect class="a pop d20" x="586" y="78" width="12" height="12" rx="2.64" fill="#F08A80"/>
+<text class="a fade d2" x="32" y="62" font-size="28" font-weight="700" fill="#1E0B0C" text-anchor="start">DiscordSentinel</text>
+<text class="a fade d8" x="32" y="120" font-size="20" font-weight="400" fill="#7A5E5A" text-anchor="start">Discord bot for server health checks, activity</text>
+<text class="a fade d11" x="32" y="146" font-size="20" font-weight="400" fill="#7A5E5A" text-anchor="start">analytics and config backups</text>
+<rect class="a pop d18" x="32" y="209" width="16" height="16" rx="3.52" fill="#E1141A"/>
+<text class="a fade d18" x="58" y="224" font-size="19" font-weight="400" fill="#1E0B0C" text-anchor="start">Python</text>
+<g class="a pop d22"><rect x="148.39999999999998" y="202" width="124" height="31" rx="7" fill="#F1E2DD"/>
+<text x="159.4" y="223" font-size="17" font-weight="400" fill="#1E0B0C" text-anchor="start">discord.py</text>
+</g>
+<g class="a pop d25"><rect x="282.4" y="202" width="113.8" height="31" rx="7" fill="#F1E2DD"/>
+<text x="293.4" y="223" font-size="17" font-weight="400" fill="#1E0B0C" text-anchor="start">analytics</text>
+</g>
+</svg>

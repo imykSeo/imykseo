@@ -1,0 +1,73 @@
+{
+  "username": "imykSeo",
+  "name": "ZEYAD",
+  "role": "AI engineering student, developer at PvPTiers",
+  "location": "Egypt",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "x": 0.2, "y": 0.17, "size": 0.68 },
+    "tolerance": 60
+  },
+  "about": [
+    { "message": "Developer at PvPTiers", "date": "Aug 2026 to present" },
+    { "message": "Developing content for 36s", "date": "Oct 2026 to present" },
+    { "message": "Released ArenaEngine, MeshBridge, AsyncData and DiscordSentinel", "date": "Aug 2026" },
+    { "message": "Built Hills Network, a Minecraft PvP server", "date": "Mar 2026 to Aug 2026" },
+    { "message": "Joined GitHub", "date": "Jul 2023" }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Rust", "icon": "rust" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Paper", "icon": "paper" },
+    { "name": "Gradle", "icon": "gradle" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Discord", "icon": "discord" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Actions", "icon": "githubactions" },
+    { "name": "IntelliJ", "icon": "intellijidea" },
+    { "name": "PyCharm", "icon": "pycharm" },
+    { "name": "VS Code", "icon": "vscode" }
+  ],
+  "projects": [
+    {
+      "name": "ArenaEngine",
+      "url": "https://github.com/imykSeo/ArenaEngine",
+      "description": "Paper plugin for dynamic arenas with templates, world resets, player isolation and concurrent matches",
+      "language": "Kotlin",
+      "tags": ["paper", "arenas", "minecraft"]
+    },
+    {
+      "name": "MeshBridge",
+      "url": "https://github.com/imykSeo/MeshBridge",
+      "description": "Links multiple Paper servers over Redis pub/sub to share player presence and messaging",
+      "language": "Kotlin",
+      "tags": ["paper", "redis", "pub/sub"]
+    },
+    {
+      "name": "AsyncData",
+      "url": "https://github.com/imykSeo/AsyncData",
+      "description": "Async MySQL and Redis layer for Paper plugins with pooling, batching, migrations and retries",
+      "language": "Java",
+      "tags": ["paper", "mysql", "redis"]
+    },
+    {
+      "name": "DiscordSentinel",
+      "url": "https://github.com/imykSeo/DiscordSentinel",
+      "description": "Discord bot for server health checks, activity analytics and config backups",
+      "language": "Python",
+      "tags": ["discord.py", "analytics"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/imykSeo" },
+    { "label": "PvPTiers", "icon": "globe", "url": "https://pvptiers.com" },
+    { "label": "Instagram", "icon": "instagram", "url": "" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "" },
+    { "label": "Email", "icon": "email", "url": "" }
+  ]
+}
