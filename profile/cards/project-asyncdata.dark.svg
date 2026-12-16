@@ -8,7 +8,7 @@
 <rect x="544" y="22" width="12" height="12" rx="2.64" fill="#24100F"/>
 <rect class="a pop d6" x="544" y="22" width="12" height="12" rx="2.64" fill="#E1141A"/>
 <rect x="558" y="22" width="12" height="12" rx="2.64" fill="#24100F"/>
-<rect class="a pop d8" x="558" y="22" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect class="a pop d8" x="558" y="22" width="12" height="12" rx="2.64" fill="#FFC145"/>
 <rect x="572" y="22" width="12" height="12" rx="2.64" fill="#24100F"/>
 <rect class="a pop d10" x="572" y="22" width="12" height="12" rx="2.64" fill="#E1141A"/>
 <rect x="586" y="22" width="12" height="12" rx="2.64" fill="#24100F"/>
@@ -23,28 +23,28 @@
 <rect x="586" y="36" width="12" height="12" rx="2.64" fill="#24100F"/>
 <rect x="530" y="50" width="12" height="12" rx="2.64" fill="#24100F"/>
 <rect x="544" y="50" width="12" height="12" rx="2.64" fill="#24100F"/>
-<rect class="a pop d10" x="544" y="50" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect class="a pop d10" x="544" y="50" width="12" height="12" rx="2.64" fill="#FFC145"/>
 <rect x="558" y="50" width="12" height="12" rx="2.64" fill="#24100F"/>
 <rect class="a pop d12" x="558" y="50" width="12" height="12" rx="2.64" fill="#E1141A"/>
 <rect x="572" y="50" width="12" height="12" rx="2.64" fill="#24100F"/>
-<rect class="a pop d14" x="572" y="50" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect class="a pop d14" x="572" y="50" width="12" height="12" rx="2.64" fill="#FFC145"/>
 <rect x="586" y="50" width="12" height="12" rx="2.64" fill="#24100F"/>
 <rect x="530" y="64" width="12" height="12" rx="2.64" fill="#24100F"/>
 <rect x="544" y="64" width="12" height="12" rx="2.64" fill="#24100F"/>
-<rect class="a pop d12" x="544" y="64" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect class="a pop d12" x="544" y="64" width="12" height="12" rx="2.64" fill="#FFC145"/>
 <rect x="558" y="64" width="12" height="12" rx="2.64" fill="#24100F"/>
 <rect x="572" y="64" width="12" height="12" rx="2.64" fill="#24100F"/>
-<rect class="a pop d16" x="572" y="64" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect class="a pop d16" x="572" y="64" width="12" height="12" rx="2.64" fill="#FFC145"/>
 <rect x="586" y="64" width="12" height="12" rx="2.64" fill="#24100F"/>
 <rect x="530" y="78" width="12" height="12" rx="2.64" fill="#24100F"/>
-<rect class="a pop d12" x="530" y="78" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect class="a pop d12" x="530" y="78" width="12" height="12" rx="2.64" fill="#FFC145"/>
 <rect x="544" y="78" width="12" height="12" rx="2.64" fill="#24100F"/>
-<rect class="a pop d14" x="544" y="78" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect class="a pop d14" x="544" y="78" width="12" height="12" rx="2.64" fill="#FFC145"/>
 <rect x="558" y="78" width="12" height="12" rx="2.64" fill="#24100F"/>
 <rect x="572" y="78" width="12" height="12" rx="2.64" fill="#24100F"/>
-<rect class="a pop d18" x="572" y="78" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect class="a pop d18" x="572" y="78" width="12" height="12" rx="2.64" fill="#FFC145"/>
 <rect x="586" y="78" width="12" height="12" rx="2.64" fill="#24100F"/>
-<rect class="a pop d20" x="586" y="78" width="12" height="12" rx="2.64" fill="#FF5A5E"/>
+<rect class="a pop d20" x="586" y="78" width="12" height="12" rx="2.64" fill="#FFC145"/>
 <text class="a fade d2" x="32" y="62" font-size="28" font-weight="700" fill="#FBF3EC" text-anchor="start">AsyncData</text>
 <text class="a fade d8" x="32" y="120" font-size="20" font-weight="400" fill="#A98F8B" text-anchor="start">Async MySQL and Redis layer for Paper plugins</text>
 <text class="a fade d11" x="32" y="146" font-size="20" font-weight="400" fill="#A98F8B" text-anchor="start">with pooling, batching, migrations and retries</text>

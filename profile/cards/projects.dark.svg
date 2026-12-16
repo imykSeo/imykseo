@@ -10,7 +10,7 @@
 <rect x="224" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d1" x="224" y="25" width="15" height="15" rx="3.3" fill="#5A0D12"/>
 <rect x="224" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d2" x="224" y="43" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d2" x="224" y="43" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="242" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d1" x="242" y="25" width="15" height="15" rx="3.3" fill="#5A0D12"/>
 <rect x="242" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
@@ -25,19 +25,19 @@
 <rect x="296" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d3" x="296" y="25" width="15" height="15" rx="3.3" fill="#5A0D12"/>
 <rect x="296" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d3" x="296" y="43" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d3" x="296" y="43" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="314" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d3" x="314" y="25" width="15" height="15" rx="3.3" fill="#E1141A"/>
 <rect x="314" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d4" x="314" y="43" width="15" height="15" rx="3.3" fill="#9A1218"/>
 <rect x="332" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d4" x="332" y="25" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d4" x="332" y="25" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="332" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d5" x="332" y="43" width="15" height="15" rx="3.3" fill="#9A1218"/>
 <rect x="350" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d4" x="350" y="25" width="15" height="15" rx="3.3" fill="#5A0D12"/>
 <rect x="350" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d5" x="350" y="43" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d5" x="350" y="43" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="368" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d5" x="368" y="25" width="15" height="15" rx="3.3" fill="#5A0D12"/>
 <rect x="368" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
@@ -83,12 +83,12 @@
 <rect x="566" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d11" x="566" y="43" width="15" height="15" rx="3.3" fill="#9A1218"/>
 <rect x="584" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d11" x="584" y="25" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d11" x="584" y="25" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="584" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect x="602" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d11" x="602" y="25" width="15" height="15" rx="3.3" fill="#E1141A"/>
 <rect x="602" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d12" x="602" y="43" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d12" x="602" y="43" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="620" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d12" x="620" y="25" width="15" height="15" rx="3.3" fill="#5A0D12"/>
 <rect x="620" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
@@ -98,13 +98,13 @@
 <rect x="638" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d13" x="638" y="43" width="15" height="15" rx="3.3" fill="#9A1218"/>
 <rect x="656" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d13" x="656" y="25" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d13" x="656" y="25" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="656" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d14" x="656" y="43" width="15" height="15" rx="3.3" fill="#9A1218"/>
 <rect x="674" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d13" x="674" y="25" width="15" height="15" rx="3.3" fill="#5A0D12"/>
 <rect x="674" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d14" x="674" y="43" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d14" x="674" y="43" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="692" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect x="692" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d15" x="692" y="43" width="15" height="15" rx="3.3" fill="#E1141A"/>
@@ -118,7 +118,7 @@
 <rect class="a pop d16" x="728" y="43" width="15" height="15" rx="3.3" fill="#E1141A"/>
 <rect x="746" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect x="746" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d16" x="746" y="43" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d16" x="746" y="43" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="764" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d16" x="764" y="25" width="15" height="15" rx="3.3" fill="#9A1218"/>
 <rect x="764" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
@@ -127,15 +127,15 @@
 <rect class="a pop d16" x="782" y="25" width="15" height="15" rx="3.3" fill="#E1141A"/>
 <rect x="782" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect x="800" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d17" x="800" y="25" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d17" x="800" y="25" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="800" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d18" x="800" y="43" width="15" height="15" rx="3.3" fill="#9A1218"/>
 <rect x="818" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d17" x="818" y="25" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d17" x="818" y="25" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="818" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d18" x="818" y="43" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d18" x="818" y="43" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="836" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d18" x="836" y="25" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d18" x="836" y="25" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="836" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect x="854" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d18" x="854" y="25" width="15" height="15" rx="3.3" fill="#E1141A"/>
@@ -147,7 +147,7 @@
 <rect class="a pop d20" x="872" y="43" width="15" height="15" rx="3.3" fill="#5A0D12"/>
 <rect x="890" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect x="890" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d20" x="890" y="43" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d20" x="890" y="43" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="908" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect x="908" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d21" x="908" y="43" width="15" height="15" rx="3.3" fill="#9A1218"/>
@@ -170,16 +170,16 @@
 <rect x="998" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d22" x="998" y="25" width="15" height="15" rx="3.3" fill="#9A1218"/>
 <rect x="998" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d23" x="998" y="43" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d23" x="998" y="43" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="1016" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d23" x="1016" y="25" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d23" x="1016" y="25" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="1016" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect x="1034" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d23" x="1034" y="25" width="15" height="15" rx="3.3" fill="#5A0D12"/>
 <rect x="1034" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d24" x="1034" y="43" width="15" height="15" rx="3.3" fill="#5A0D12"/>
 <rect x="1052" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d24" x="1052" y="25" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d24" x="1052" y="25" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="1052" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d25" x="1052" y="43" width="15" height="15" rx="3.3" fill="#9A1218"/>
 <rect x="1070" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
@@ -189,7 +189,7 @@
 <rect x="1088" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d25" x="1088" y="25" width="15" height="15" rx="3.3" fill="#9A1218"/>
 <rect x="1088" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d26" x="1088" y="43" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d26" x="1088" y="43" width="15" height="15" rx="3.3" fill="#FFC145"/>
 <rect x="1106" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect class="a pop d25" x="1106" y="25" width="15" height="15" rx="3.3" fill="#E1141A"/>
 <rect x="1106" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
@@ -218,5 +218,5 @@
 <rect class="a pop d29" x="1214" y="43" width="15" height="15" rx="3.3" fill="#5A0D12"/>
 <rect x="1232" y="25" width="15" height="15" rx="3.3" fill="#24100F"/>
 <rect x="1232" y="43" width="15" height="15" rx="3.3" fill="#24100F"/>
-<rect class="a pop d30" x="1232" y="43" width="15" height="15" rx="3.3" fill="#FF5A5E"/>
+<rect class="a pop d30" x="1232" y="43" width="15" height="15" rx="3.3" fill="#FFC145"/>
 </svg>

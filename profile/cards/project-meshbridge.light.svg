@@ -4,37 +4,37 @@
 @media (prefers-reduced-motion:no-preference){.a{animation-duration:12s;animation-iteration-count:infinite;animation-fill-mode:backwards;transform-box:fill-box;transform-origin:center}@keyframes pop{0%{opacity:0;transform:scale(.2)}2.33%{opacity:1;transform:scale(1.16)}3.33%,83.33%{opacity:1;transform:none}86.25%{opacity:0;transform:scale(.2)}100%{opacity:0;transform:scale(.2)}}.pop{animation-name:pop}@keyframes fade{0%{opacity:0;transform:translateX(-10px)}3.33%,83.33%{opacity:1;transform:none}86.25%{opacity:0;transform:none}100%{opacity:0;transform:none}}.fade{animation-name:fade}.d2{animation-delay:0.1s}.d4{animation-delay:0.2s}.d6{animation-delay:0.3s}.d8{animation-delay:0.4s}.d10{animation-delay:0.5s}.d11{animation-delay:0.55s}.d12{animation-delay:0.6s}.d14{animation-delay:0.7s}.d16{animation-delay:0.8s}.d18{animation-delay:0.9s}.d20{animation-delay:1s}.d22{animation-delay:1.1s}.d25{animation-delay:1.25s}.d28{animation-delay:1.4s}}</style>
 <rect x="1" y="1" width="628" height="254" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
 <rect x="530" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
-<rect class="a pop d4" x="530" y="22" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect class="a pop d4" x="530" y="22" width="12" height="12" rx="2.64" fill="#CF8A00"/>
 <rect x="544" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
-<rect class="a pop d6" x="544" y="22" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect class="a pop d6" x="544" y="22" width="12" height="12" rx="2.64" fill="#CF8A00"/>
 <rect x="558" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
 <rect class="a pop d8" x="558" y="22" width="12" height="12" rx="2.64" fill="#F08A80"/>
 <rect x="572" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
-<rect class="a pop d10" x="572" y="22" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect class="a pop d10" x="572" y="22" width="12" height="12" rx="2.64" fill="#CF8A00"/>
 <rect x="586" y="22" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
-<rect class="a pop d12" x="586" y="22" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect class="a pop d12" x="586" y="22" width="12" height="12" rx="2.64" fill="#CF8A00"/>
 <rect x="530" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
-<rect class="a pop d6" x="530" y="36" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect class="a pop d6" x="530" y="36" width="12" height="12" rx="2.64" fill="#CF8A00"/>
 <rect x="544" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
 <rect class="a pop d8" x="544" y="36" width="12" height="12" rx="2.64" fill="#F08A80"/>
 <rect x="558" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
-<rect class="a pop d10" x="558" y="36" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect class="a pop d10" x="558" y="36" width="12" height="12" rx="2.64" fill="#CF8A00"/>
 <rect x="572" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
 <rect class="a pop d12" x="572" y="36" width="12" height="12" rx="2.64" fill="#F08A80"/>
 <rect x="586" y="36" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
-<rect class="a pop d14" x="586" y="36" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect class="a pop d14" x="586" y="36" width="12" height="12" rx="2.64" fill="#CF8A00"/>
 <rect x="530" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
 <rect class="a pop d8" x="530" y="50" width="12" height="12" rx="2.64" fill="#E1141A"/>
 <rect x="544" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
 <rect class="a pop d10" x="544" y="50" width="12" height="12" rx="2.64" fill="#E1141A"/>
 <rect x="558" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
-<rect class="a pop d12" x="558" y="50" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect class="a pop d12" x="558" y="50" width="12" height="12" rx="2.64" fill="#CF8A00"/>
 <rect x="572" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
 <rect class="a pop d14" x="572" y="50" width="12" height="12" rx="2.64" fill="#E1141A"/>
 <rect x="586" y="50" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
 <rect class="a pop d16" x="586" y="50" width="12" height="12" rx="2.64" fill="#E1141A"/>
 <rect x="530" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
-<rect class="a pop d10" x="530" y="64" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect class="a pop d10" x="530" y="64" width="12" height="12" rx="2.64" fill="#CF8A00"/>
 <rect x="544" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
 <rect class="a pop d12" x="544" y="64" width="12" height="12" rx="2.64" fill="#F08A80"/>
 <rect x="558" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
@@ -42,14 +42,14 @@
 <rect x="572" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
 <rect class="a pop d16" x="572" y="64" width="12" height="12" rx="2.64" fill="#F08A80"/>
 <rect x="586" y="64" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
-<rect class="a pop d18" x="586" y="64" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect class="a pop d18" x="586" y="64" width="12" height="12" rx="2.64" fill="#CF8A00"/>
 <rect x="530" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
-<rect class="a pop d12" x="530" y="78" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect class="a pop d12" x="530" y="78" width="12" height="12" rx="2.64" fill="#CF8A00"/>
 <rect x="544" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
 <rect x="558" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
 <rect x="572" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
 <rect x="586" y="78" width="12" height="12" rx="2.64" fill="#F1E2DD"/>
-<rect class="a pop d20" x="586" y="78" width="12" height="12" rx="2.64" fill="#9A0B10"/>
+<rect class="a pop d20" x="586" y="78" width="12" height="12" rx="2.64" fill="#CF8A00"/>
 <text class="a fade d2" x="32" y="62" font-size="28" font-weight="700" fill="#1E0B0C" text-anchor="start">MeshBridge</text>
 <text class="a fade d8" x="32" y="120" font-size="20" font-weight="400" fill="#7A5E5A" text-anchor="start">Links multiple Paper servers over Redis pub/sub</text>
 <text class="a fade d11" x="32" y="146" font-size="20" font-weight="400" fill="#7A5E5A" text-anchor="start">to share player presence and messaging</text>

@@ -25,9 +25,9 @@
 <rect class="a drop d13" x="58.6" y="215" width="18" height="18" rx="3.96" fill="#E1141A"/>
 <rect class="a drop d14" x="79.6" y="215" width="18" height="18" rx="3.96" fill="#E1141A"/>
 <rect class="a drop d15" x="100.6" y="215" width="18" height="18" rx="3.96" fill="#FF5A5E"/>
-<rect class="a drop d15" x="58.6" y="194" width="18" height="18" rx="3.96" fill="#E1141A"/>
-<rect class="a drop d16" x="79.6" y="194" width="18" height="18" rx="3.96" fill="#E1141A"/>
-<rect class="a drop d17" x="100.6" y="194" width="18" height="18" rx="3.96" fill="#E1141A"/>
+<rect class="a drop d15" x="58.6" y="194" width="18" height="18" rx="3.96" fill="#FFC145"/>
+<rect class="a drop d16" x="79.6" y="194" width="18" height="18" rx="3.96" fill="#FFC145"/>
+<rect class="a drop d17" x="100.6" y="194" width="18" height="18" rx="3.96" fill="#FFC145"/>
 <text class="a pop d22" x="88.6" y="182" font-size="24" font-weight="700" fill="#FBF3EC" text-anchor="middle">20</text>
 <text x="88.6" y="390" font-size="19" font-weight="400" fill="#A98F8B" text-anchor="middle">Commits</text>
 <rect x="171.8" y="341" width="18" height="18" rx="3.96" fill="#24100F"/>
@@ -57,9 +57,9 @@
 <rect class="a drop d16" x="511.4" y="278" width="18" height="18" rx="3.96" fill="#FF5A5E"/>
 <rect class="a drop d17" x="532.4" y="278" width="18" height="18" rx="3.96" fill="#E1141A"/>
 <rect class="a drop d18" x="553.4" y="278" width="18" height="18" rx="3.96" fill="#E1141A"/>
-<rect class="a drop d18" x="511.4" y="257" width="18" height="18" rx="3.96" fill="#9A1218"/>
-<rect class="a drop d19" x="532.4" y="257" width="18" height="18" rx="3.96" fill="#E1141A"/>
-<rect class="a drop d20" x="553.4" y="257" width="18" height="18" rx="3.96" fill="#9A1218"/>
+<rect class="a drop d18" x="511.4" y="257" width="18" height="18" rx="3.96" fill="#FFC145"/>
+<rect class="a drop d19" x="532.4" y="257" width="18" height="18" rx="3.96" fill="#FFC145"/>
+<rect class="a drop d20" x="553.4" y="257" width="18" height="18" rx="3.96" fill="#FFC145"/>
 <text class="a pop d25" x="541.4" y="245" font-size="24" font-weight="700" fill="#FBF3EC" text-anchor="middle">5</text>
 <text x="541.4" y="390" font-size="19" font-weight="400" fill="#A98F8B" text-anchor="middle">Repos</text>
 </svg>

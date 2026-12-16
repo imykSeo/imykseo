@@ -451,16 +451,16 @@
 <rect class="a pop d31" x="916" y="129" width="14" height="14" rx="3.08" fill="#5A0D12"/>
 <rect class="a pop d31" x="916" y="146" width="14" height="14" rx="3.08" fill="#5A0D12"/>
 <rect class="a pop d31" x="916" y="163" width="14" height="14" rx="3.08" fill="#5A0D12"/>
-<rect class="a pop d44" x="898" y="128" width="16" height="16" rx="4" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="2"/>
-<rect class="a pop d48" x="898" y="145" width="16" height="16" rx="4" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="2"/>
-<rect class="a pop d52" x="898" y="162" width="16" height="16" rx="4" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="2"/>
-<rect class="a pop d56" x="898" y="179" width="16" height="16" rx="4" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="2"/>
-<rect class="a pop d60" x="898" y="196" width="16" height="16" rx="4" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="2"/>
-<rect class="a pop d64" x="898" y="213" width="16" height="16" rx="4" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="2"/>
-<rect class="a pop d68" x="915" y="111" width="16" height="16" rx="4" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="2"/>
-<rect class="a pop d72" x="915" y="128" width="16" height="16" rx="4" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="2"/>
-<rect class="a pop d76" x="915" y="145" width="16" height="16" rx="4" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="2"/>
-<rect class="a pop d80" x="915" y="162" width="16" height="16" rx="4" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="2"/>
+<rect class="a pop d44" x="898" y="128" width="16" height="16" rx="4" fill="#FFC145" stroke="#FBF3EC" stroke-width="2"/>
+<rect class="a pop d48" x="898" y="145" width="16" height="16" rx="4" fill="#FFC145" stroke="#FBF3EC" stroke-width="2"/>
+<rect class="a pop d52" x="898" y="162" width="16" height="16" rx="4" fill="#FFC145" stroke="#FBF3EC" stroke-width="2"/>
+<rect class="a pop d56" x="898" y="179" width="16" height="16" rx="4" fill="#FFC145" stroke="#FBF3EC" stroke-width="2"/>
+<rect class="a pop d60" x="898" y="196" width="16" height="16" rx="4" fill="#FFC145" stroke="#FBF3EC" stroke-width="2"/>
+<rect class="a pop d64" x="898" y="213" width="16" height="16" rx="4" fill="#FFC145" stroke="#FBF3EC" stroke-width="2"/>
+<rect class="a pop d68" x="915" y="111" width="16" height="16" rx="4" fill="#FFC145" stroke="#FBF3EC" stroke-width="2"/>
+<rect class="a pop d72" x="915" y="128" width="16" height="16" rx="4" fill="#FFC145" stroke="#FBF3EC" stroke-width="2"/>
+<rect class="a pop d76" x="915" y="145" width="16" height="16" rx="4" fill="#FFC145" stroke="#FBF3EC" stroke-width="2"/>
+<rect class="a pop d80" x="915" y="162" width="16" height="16" rx="4" fill="#FFC145" stroke="#FBF3EC" stroke-width="2"/>
 <text x="32" y="272" font-size="16" font-weight="400" fill="#A98F8B" text-anchor="start">Less</text>
 <rect x="80" y="259" width="14" height="14" rx="3.08" fill="#24100F"/>
 <rect x="97" y="259" width="14" height="14" rx="3.08" fill="#5A0D12"/>
@@ -468,17 +468,17 @@
 <rect x="131" y="259" width="14" height="14" rx="3.08" fill="#E1141A"/>
 <rect x="148" y="259" width="14" height="14" rx="3.08" fill="#FF5A5E"/>
 <text x="174" y="272" font-size="16" font-weight="400" fill="#A98F8B" text-anchor="start">More</text>
-<rect x="250" y="258" width="16" height="16" rx="3.52" fill="#FF5A5E"/>
+<rect x="250" y="258" width="16" height="16" rx="3.52" fill="#FFC145"/>
 <rect x="250" y="258" width="16" height="16" rx="4" fill="none" stroke="#FBF3EC" stroke-width="2"/>
 <text x="276" y="272" font-size="16" font-weight="400" fill="#A98F8B" text-anchor="start">Longest streak</text>
 <path d="M950 32v252" stroke="#2E1A1C" stroke-width="2"/>
 <text class="a fade d8" x="972" y="60" font-size="32" font-weight="700" fill="#FBF3EC" text-anchor="start">1,203</text>
 <text class="a fade d10" x="972" y="85" font-size="18" font-weight="400" fill="#FBF3EC" text-anchor="start">Total contributions</text>
 <text class="a fade d12" x="972" y="107" font-size="16" font-weight="400" fill="#A98F8B" text-anchor="start">Dec 14, 2025 to Dec 16, 2026</text>
-<text class="a fade d18" x="972" y="150" font-size="32" font-weight="700" fill="#FBF3EC" text-anchor="start">10 days</text>
+<text class="a fade d18" x="972" y="150" font-size="32" font-weight="700" fill="#FFC145" text-anchor="start">10 days</text>
 <text class="a fade d20" x="972" y="175" font-size="18" font-weight="400" fill="#FBF3EC" text-anchor="start">Current streak</text>
 <text class="a fade d22" x="972" y="197" font-size="16" font-weight="400" fill="#A98F8B" text-anchor="start">Dec 7 to Dec 16, 2026</text>
-<text class="a fade d28" x="972" y="240" font-size="32" font-weight="700" fill="#FF5A5E" text-anchor="start">10 days</text>
+<text class="a fade d28" x="972" y="240" font-size="32" font-weight="700" fill="#FFC145" text-anchor="start">10 days</text>
 <text class="a fade d30" x="972" y="265" font-size="18" font-weight="400" fill="#FBF3EC" text-anchor="start">Longest streak</text>
 <text class="a fade d32" x="972" y="287" font-size="16" font-weight="400" fill="#A98F8B" text-anchor="start">Dec 7 to Dec 16, 2026</text>
 </svg>

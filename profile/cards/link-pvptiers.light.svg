@@ -7,15 +7,15 @@
 <path transform="translate(30 30) scale(1.1666666666666667)" d="M12 2.5a9.5 9.5 0 1 0 0 19a9.5 9.5 0 1 0 0-19zM2.5 12h19M12 2.5c5.5 5.5 5.5 13.5 0 19M12 2.5c-5.5 5.5-5.5 13.5 0 19" fill="none" stroke="#1E0B0C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text class="a fade d6" x="86" y="52" font-size="22" font-weight="700" fill="#1E0B0C" text-anchor="start">PvPTiers</text>
-<rect class="a pop d20" x="244" y="25" width="6.5" height="6.5" rx="1.43" fill="#E1141A"/>
-<rect class="a pop d22" x="252" y="25" width="6.5" height="6.5" rx="1.43" fill="#E1141A"/>
-<rect class="a pop d24" x="260" y="25" width="6.5" height="6.5" rx="1.43" fill="#E1141A"/>
-<rect class="a pop d26" x="268" y="25" width="6.5" height="6.5" rx="1.43" fill="#E1141A"/>
-<rect class="a pop d22" x="260" y="33" width="6.5" height="6.5" rx="1.43" fill="#E1141A"/>
-<rect class="a pop d24" x="268" y="33" width="6.5" height="6.5" rx="1.43" fill="#E1141A"/>
-<rect class="a pop d18" x="252" y="41" width="6.5" height="6.5" rx="1.43" fill="#E1141A"/>
-<rect class="a pop d22" x="268" y="41" width="6.5" height="6.5" rx="1.43" fill="#E1141A"/>
-<rect class="a pop d14" x="244" y="49" width="6.5" height="6.5" rx="1.43" fill="#E1141A"/>
-<rect class="a pop d20" x="268" y="49" width="6.5" height="6.5" rx="1.43" fill="#E1141A"/>
-<rect class="a pop d10" x="236" y="57" width="6.5" height="6.5" rx="1.43" fill="#E1141A"/>
+<rect class="a pop d20" x="244" y="25" width="6.5" height="6.5" rx="1.43" fill="#CF8A00"/>
+<rect class="a pop d22" x="252" y="25" width="6.5" height="6.5" rx="1.43" fill="#CF8A00"/>
+<rect class="a pop d24" x="260" y="25" width="6.5" height="6.5" rx="1.43" fill="#CF8A00"/>
+<rect class="a pop d26" x="268" y="25" width="6.5" height="6.5" rx="1.43" fill="#CF8A00"/>
+<rect class="a pop d22" x="260" y="33" width="6.5" height="6.5" rx="1.43" fill="#CF8A00"/>
+<rect class="a pop d24" x="268" y="33" width="6.5" height="6.5" rx="1.43" fill="#CF8A00"/>
+<rect class="a pop d18" x="252" y="41" width="6.5" height="6.5" rx="1.43" fill="#CF8A00"/>
+<rect class="a pop d22" x="268" y="41" width="6.5" height="6.5" rx="1.43" fill="#CF8A00"/>
+<rect class="a pop d14" x="244" y="49" width="6.5" height="6.5" rx="1.43" fill="#CF8A00"/>
+<rect class="a pop d20" x="268" y="49" width="6.5" height="6.5" rx="1.43" fill="#CF8A00"/>
+<rect class="a pop d10" x="236" y="57" width="6.5" height="6.5" rx="1.43" fill="#CF8A00"/>
 </svg>

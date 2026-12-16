@@ -25,7 +25,7 @@ function drawFace(card, face, random) {
 }
 
 function drawName(card, name, random) {
-  const { levels, accent } = card.theme
+  const { levels, gold } = card.theme
   const [left, top, width, height] = [430, 30, 820, 262]
   const letters = spell(name)
   const nameCols = name.length * 6 - 1
@@ -53,12 +53,12 @@ function drawName(card, name, random) {
 
   const squares = letters.map(({ col, row }) => ({ col, x: at(startCol + col, 0)[0], y: at(0, startRow + row)[1] }))
   for (const { col, x, y } of squares) {
-    card.square(x, y, size, accent, card.enter('pop', 1.5 + (col / nameCols) * 1.5))
+    card.square(x, y, size, gold, card.enter('pop', 1.5 + (col / nameCols) * 1.5))
   }
 
   const clips = squares.map(({ x, y }) => `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${size.toFixed(1)}" height="${size.toFixed(1)}" rx="${(size * 0.22).toFixed(1)}"/>`)
   card.add(`<clipPath id="name">${clips.join('')}</clipPath>`)
-  card.add('<linearGradient id="light"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>')
+  card.add('<linearGradient id="light"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>')
   card.add(`<g clip-path="url(#name)"><rect class="sweep" x="${left - 220}" y="${top}" width="220" height="${height}" fill="url(#light)"/></g>`)
   const travel = `transform:translateX(${width + 220}px)`
   card.style(`@keyframes sweep{0%,${card.percent(3.6)}{opacity:1;transform:none}${card.percent(5.4)}{opacity:1;${travel}}${card.percent(5.5)},${card.percent(7.6)}{opacity:0;transform:none}${card.percent(7.7)}{opacity:1;transform:none}${card.percent(9.5)}{opacity:1;${travel}}${card.percent(9.6)},100%{opacity:0;${travel}}}.sweep{animation:sweep ${card.period}s linear infinite}`)
@@ -71,7 +71,7 @@ export function header({ config, face, theme }) {
   drawFace(card, face, random)
   drawName(card, name, random)
   card.text(430, 342, fit(role, 27, 820), { size: 27, weight: 700, motion: card.enter('fade', 2.4) })
-  card.text(430, 382, location, { size: 23, fill: theme.muted, motion: card.enter('fade', 2.6) })
+  card.text(430, 382, location, { size: 23, fill: theme.goldText, motion: card.enter('fade', 2.6) })
   return card
 }
 
@@ -90,7 +90,7 @@ export function about({ config, theme }) {
     const y = first + i * pitch
     const delay = i * 0.5
     const baseline = y + 8
-    card.square(36, y - node / 2, node, i ? theme.levels[3] : theme.accent, card.enter('pop', delay))
+    card.square(36, y - node / 2, node, i ? theme.levels[3] : theme.gold, card.enter('pop', delay))
     if (i < commits.length - 1) {
       for (let dot = 0; dot < 4; dot++) {
         card.square(41, y + 12.5 + dot * 9, 7, theme.levels[2], card.enter('pop', delay + 0.1 + dot * 0.1))
@@ -102,7 +102,7 @@ export function about({ config, theme }) {
     let x = 78 + textWidth(`${hash} `, 22) + 6
     if (i === 0) {
       const head = '(HEAD -> main)'
-      card.text(x, baseline, head, { size: 22, weight: 700, fill: theme.accent, motion: card.enter('fade', delay + 0.2) })
+      card.text(x, baseline, head, { size: 22, weight: 700, fill: theme.goldText, motion: card.enter('fade', delay + 0.2) })
       x += textWidth(`${head} `, 22)
     }
     const dateStart = FULL - 32 - textWidth(date, 20)
@@ -167,7 +167,8 @@ export function stats({ github, theme }) {
     const height = Math.ceil((Math.log1p(value) / tallest) * rows)
     for (let row = 0; row < height; row++) {
       for (let col = 0; col < 3; col++) {
-        const fill = theme.levels[pick(random, [2, 3, 3, 3, 4])]
+        const red = theme.levels[pick(random, [2, 3, 3, 3, 4])]
+        const fill = row === height - 1 ? theme.gold : red
         const delay = i * 0.12 + row * 0.11 + col * 0.05
         card.square(left + col * pitch, base - (row + 1) * pitch, 18, fill, card.enter('drop', delay))
       }
@@ -207,7 +208,7 @@ export function languages({ github, theme }) {
     const delay = owners.indexOf(i) * 0.02
     card.square(374, y, 20, theme.languages[i], card.enter('pop', delay))
     card.text(406, y + 17, fit(name, 20, 140), { size: 20, motion: card.enter('fade', delay) })
-    card.text(HALF - 32, y + 17, `${percent}%`, { size: 20, weight: 700, anchor: 'end', motion: card.enter('fade', delay) })
+    card.text(HALF - 32, y + 17, `${percent}%`, { size: 20, weight: 700, fill: theme.goldText, anchor: 'end', motion: card.enter('fade', delay) })
   })
   return card
 }
@@ -250,13 +251,13 @@ export function streak({ github, theme }) {
   longest.forEach(({ date }, i) => {
     const { x, y } = cells.get(date)
     const motion = card.enter('pop', 2.2 + i * pace)
-    card.add(`<rect${motion} x="${x - 1}" y="${y - 1}" width="16" height="16" rx="4" fill="${theme.accent}" stroke="${theme.text}" stroke-width="2"/>`)
+    card.add(`<rect${motion} x="${x - 1}" y="${y - 1}" width="16" height="16" rx="4" fill="${theme.gold}" stroke="${theme.text}" stroke-width="2"/>`)
   })
 
   card.text(left, 272, 'Less', { size: 16, fill: theme.muted })
   theme.levels.forEach((fill, level) => card.square(80 + level * pitch, 259, size, fill))
   card.text(174, 272, 'More', { size: 16, fill: theme.muted })
-  card.square(250, 258, 16, theme.accent)
+  card.square(250, 258, 16, theme.gold)
   card.add(`<rect x="250" y="258" width="16" height="16" rx="4" fill="none" stroke="${theme.text}" stroke-width="2"/>`)
   card.text(276, 272, 'Longest streak', { size: 16, fill: theme.muted })
 
@@ -269,7 +270,7 @@ export function streak({ github, theme }) {
   facts.forEach(([value, label, dates], i) => {
     const y = 60 + i * 90
     const delay = 0.4 + i * 0.5
-    card.text(972, y, value, { size: 32, weight: 700, fill: i === 2 ? theme.accent : theme.text, motion: card.enter('fade', delay) })
+    card.text(972, y, value, { size: 32, weight: 700, fill: i ? theme.goldText : theme.text, motion: card.enter('fade', delay) })
     card.text(972, y + 25, label, { size: 18, motion: card.enter('fade', delay + 0.1) })
     card.text(972, y + 47, dates, { size: 16, fill: theme.muted, motion: card.enter('fade', delay + 0.2) })
   })
@@ -285,7 +286,7 @@ export function projectsHeading({ theme }) {
       const [x, y] = [206 + col * 18, 25 + row * 18]
       const level = pick(random, [0, 1, 1, 2, 3, 4])
       card.square(x, y, 15, theme.levels[0])
-      if (level) card.square(x, y, 15, theme.levels[level], card.enter('pop', col * 0.025 + row * 0.05))
+      if (level) card.square(x, y, 15, level === 4 ? theme.gold : theme.levels[level], card.enter('pop', col * 0.025 + row * 0.05))
     }
   }
   return card
@@ -293,13 +294,14 @@ export function projectsHeading({ theme }) {
 
 // A 5x5 mirrored emblem made from the repo name, like GitHub's default avatars.
 function drawEmblem(card, name, left, top) {
+  const colours = [...card.theme.levels.slice(0, 4), card.theme.gold]
   const bytes = createHash('sha1').update(name).digest()
   for (let row = 0; row < 5; row++) {
     for (let col = 0; col < 5; col++) {
       const value = bytes[row * 3 + Math.min(col, 4 - col)]
       const [x, y] = [left + col * 14, top + row * 14]
       card.square(x, y, 12, card.theme.levels[0])
-      if (value % 5 > 1) card.square(x, y, 12, card.theme.levels[value % 5], card.enter('pop', 0.2 + (row + col) * 0.1))
+      if (value % 5 > 1) card.square(x, y, 12, colours[value % 5], card.enter('pop', 0.2 + (row + col) * 0.1))
     }
   }
 }
@@ -336,7 +338,7 @@ export function link({ link: { label, icon }, theme }) {
   card.add('</g>')
   card.text(86, 52, fit(label, 22, 150), { size: 22, weight: 700, motion: card.enter('fade', 0.3) })
   ARROW.forEach((line, row) => [...line].forEach((pixel, col) => {
-    if (pixel === '#') card.square(236 + col * 8, 25 + row * 8, 6.5, theme.accent, card.enter('pop', 0.5 + (4 - row + col) * 0.1))
+    if (pixel === '#') card.square(236 + col * 8, 25 + row * 8, 6.5, theme.gold, card.enter('pop', 0.5 + (4 - row + col) * 0.1))
   }))
   return card
 }
@@ -349,7 +351,7 @@ export function footer({ theme }) {
     const x = 32 + i * 20.3
     const level = Math.min(4, 1 + Math.floor((i / 60) * 3 + random()))
     card.square(x, 78, 17.3, theme.levels[0])
-    card.square(x, 78, 17.3, theme.levels[level], card.enter('pop', 0.4 + i * 0.035))
+    card.square(x, 78, 17.3, i < 52 ? theme.levels[level] : theme.gold, card.enter('pop', 0.4 + i * 0.035))
   }
   card.text(32, 136, 'Everything up-to-date', { size: 22, fill: theme.muted, motion: card.enter('fade', 2.7) })
   return card
