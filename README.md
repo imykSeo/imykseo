@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats.dark.svg"><img src="./profile/cards/stats.light.svg" width="49%" alt="Stats: 21 Commits, 0 PRs, 0 Issues, 0 Stars, 5 Repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats.dark.svg"><img src="./profile/cards/stats.light.svg" width="49%" alt="Stats: 22 Commits, 0 PRs, 0 Issues, 0 Stars, 5 Repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages.dark.svg"><img src="./profile/cards/languages.light.svg" width="49%" alt="Languages: Kotlin 61%, Python 24%, Java 15%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak.dark.svg"><img src="./profile/cards/streak.light.svg" width="100%" alt="1204 contributions in the last year. Current streak 10 days. Longest streak 10 days, Dec 7 to Dec 16, 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak.dark.svg"><img src="./profile/cards/streak.light.svg" width="100%" alt="1205 contributions in the last year. Current streak 10 days. Longest streak 10 days, Dec 7 to Dec 16, 2026"></picture>
 </p>
 
 <p align="center">
