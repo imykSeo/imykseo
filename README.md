@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak.dark.svg"><img src="./profile/cards/streak.light.svg" width="100%" alt="1298 contributions in the last year. Current streak 15 days. Longest streak 15 days, Dec 7 to Dec 21, 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak.dark.svg"><img src="./profile/cards/streak.light.svg" width="100%" alt="1301 contributions in the last year. Current streak 16 days. Longest streak 16 days, Dec 7 to Dec 22, 2026"></picture>
 </p>
 
 <p align="center">
