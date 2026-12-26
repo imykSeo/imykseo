@@ -386,6 +386,7 @@
 <rect x="916" y="163" width="14" height="14" rx="3.08" fill="#24100F"/>
 <rect x="916" y="180" width="14" height="14" rx="3.08" fill="#24100F"/>
 <rect x="916" y="197" width="14" height="14" rx="3.08" fill="#24100F"/>
+<rect x="916" y="214" width="14" height="14" rx="3.08" fill="#24100F"/>
 <rect class="a pop d21" x="627" y="197" width="14" height="14" rx="3.08" fill="#5A0D12"/>
 <rect class="a pop d21" x="627" y="214" width="14" height="14" rx="3.08" fill="#5A0D12"/>
 <rect class="a pop d22" x="644" y="112" width="14" height="14" rx="3.08" fill="#5A0D12"/>
@@ -491,7 +492,7 @@
 <path d="M950 32v252" stroke="#2E1A1C" stroke-width="2"/>
 <text class="a fade d8" x="972" y="60" font-size="32" font-weight="700" fill="#FBF3EC" text-anchor="start">1,331</text>
 <text class="a fade d10" x="972" y="85" font-size="18" font-weight="400" fill="#FBF3EC" text-anchor="start">Total contributions</text>
-<text class="a fade d12" x="972" y="107" font-size="16" font-weight="400" fill="#A98F8B" text-anchor="start">Dec 21, 2025 to Dec 25, 2026</text>
+<text class="a fade d12" x="972" y="107" font-size="16" font-weight="400" fill="#A98F8B" text-anchor="start">Dec 21, 2025 to Dec 26, 2026</text>
 <text class="a fade d18" x="972" y="150" font-size="32" font-weight="700" fill="#FFC145" text-anchor="start">1 day</text>
 <text class="a fade d20" x="972" y="175" font-size="18" font-weight="400" fill="#FBF3EC" text-anchor="start">Current streak</text>
 <text class="a fade d22" x="972" y="197" font-size="16" font-weight="400" fill="#A98F8B" text-anchor="start">Dec 25, 2026</text>
